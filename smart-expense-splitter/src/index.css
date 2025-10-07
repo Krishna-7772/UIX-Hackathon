@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Global styles for premium look */
+:root {
+  --app-gradient: radial-gradient(1200px 800px at 10% 0%, rgba(145,94,255,0.15), transparent),
+    radial-gradient(1000px 700px at 90% 10%, rgba(43,210,255,0.12), transparent);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply antialiased bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300;
+  background-image: var(--app-gradient);
+}
+
+/* Nice scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.6) transparent;
+}
+
+/* Utility helpers */
+.glass {
+  @apply bg-white/70 dark:bg-slate-800/60 backdrop-blur-xl border border-white/20 dark:border-slate-700/50 shadow-lg;
+}
+
+.neon-text {
+  text-shadow: 0 0 10px rgba(145,94,255,0.6), 0 0 20px rgba(43,210,255,0.35);
+}
